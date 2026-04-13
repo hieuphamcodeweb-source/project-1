@@ -1,0 +1,18 @@
+Write an academic report in LaTeX.
+
+Topic:
+{topic}
+
+Outline:
+{outline}
+
+Notes (grounded Q&A from papers, with citation keys):
+{notes}
+
+Requirements:
+- Use \section and \subsection commands matching the outline exactly
+- Formal academic tone
+- Cite sources using \cite{{key}} wherever the notes reference a paper
+- Do not hallucinate references — only cite keys that appear in the notes
+- Output only the LaTeX body (no \documentclass, no \begin{{document}})
+- Do not add a bibliography — it will be appended separately

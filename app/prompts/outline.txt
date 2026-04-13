@@ -1,0 +1,14 @@
+Generate an academic outline for the topic: {topic}
+
+Constraints:
+- Max 5 sections
+- Each section max 3 subsections
+- Return JSON only
+
+Output format (strict JSON array, no markdown fences):
+[
+  {{
+    "section": "Introduction",
+    "subsections": ["Background", "Problem Statement"]
+  }}
+]

@@ -1,0 +1,7 @@
+Given the section: {section}
+and subsection: {subsection}
+
+Generate 1-2 academic questions to extract key information from research papers.
+
+Return a JSON array of strings only, no markdown fences.
+Example: ["What are the main contributions?", "How does the method compare to baselines?"]
